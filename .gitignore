@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+.env
+*.wav
+*.flac
+*.tar.gz
+*.tgz
+*.pt
+*.ckpt
+experiments/
+data/
+cache/
